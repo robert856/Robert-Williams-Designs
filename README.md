@@ -1,6 +1,6 @@
-# RJW Studios Website
+# Robert Williams Designs Website
 
-Responsive portfolio website for RJW Studios, preserving the uploaded original design.
+Responsive portfolio website for Robert Williams Designs, preserving the uploaded original design.
 
 ## Local preview
 
